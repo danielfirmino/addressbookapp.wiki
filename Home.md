@@ -25,7 +25,7 @@
 <div class="highlight"><pre><code class="language-bash" data-lang="bash"><span class="gp">$ </span>cordova create addressbookapp com.example.addressbookapp "Address Book App"
 </code></pre></div>
 2.2 - It will generate a directory structure like this:
- <img src="http://firmino.somee.com/static/img/dirapp.png" width="369" height="154">
+ <img src="http://firmino.somee.com/static/img/dirapp.png" width="369" height="154"><br>
 2.3 - Go to the folder "www" and delete all the files. <br>
 2.4 - You should include at "www" folder the souce code(eg.: .html, .css and .js) of your app. Source code:https://github.com/danielfirmino/addressbookapp/tree/master/www
  <img src="http://firmino.somee.com/static/img/wwwfolder.png" width="250" height="233">
