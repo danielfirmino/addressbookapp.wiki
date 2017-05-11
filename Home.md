@@ -32,7 +32,7 @@
 <br>
 <h2>3- Add Platforms</h2>
 <p>For this example,we will the Android platform, but it is possible build the app for other platforms like IOS. Lear more: at https://cordova.apache.org/docs/en/latest/guide/cli/ </p>
-3.3 - Go to the app directory and run this command:
+3.1 - Go to the app directory and run this command:
 <div class="highlight"><pre><code class="language-bash" data-lang="bash"><span class="gp">$ </span>cordova platform add android
 </code></pre></div>
 <br>
