@@ -42,9 +42,9 @@
 </code></pre></div>
 4.2 Build the app:
 <div class="highlight"><pre><code class="language-bash" data-lang="bash"><span class="gp">$ </span>cordova build
-</code></pre></div>
+</code></pre></div><br>
 4.3 The "apk" android package will be created at:
-..\addressbookapp\platforms\android\build\outputs\apk
+..\addressbookapp\platforms\android\build\outputs\apk<br>
 4.4 It's possible to install the ".apk" in your Android device to test it.
 
 
