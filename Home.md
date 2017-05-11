@@ -10,7 +10,10 @@
 </td>
 </tr>
 </table>
-
+<p>Address Book App consumes a REST Web Api to create a new Contact, edit a Contact, delete a Contact and list all Contacts. This REST Web Api actually doesn't create, update or delete a record, but it returns a valid http status to simulate these operations. For data manipulation and presentation it uses Angular.js with bootstrap. It allow contains referente to Sweet Alert (customized popups).<br>
+<i>Reference:</i><br>
+Sweet alert: http://t4t5.github.io/sweetalert/<br>
+Public API for test: https://jsonplaceholder.typicode.com/<p>
 
 <h2>1 - Setting up your environment for Mobile development </h2>
 1.1 - Install Node.JS.  How to: https://nodejs.org/en/ <br>
