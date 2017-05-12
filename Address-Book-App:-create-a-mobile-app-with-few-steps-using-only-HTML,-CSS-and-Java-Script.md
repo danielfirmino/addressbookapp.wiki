@@ -1,5 +1,4 @@
  # Address Book App: A Mobile App sample developed with Apache Cordova
-<p align="justify"><img src="http://cordova.apache.org/static/img/cordova_bot.png" width="50" height="50"> <a href="http://cordova.apache.org/">Apache Cordova</a> is a mobile application development framework that allows you create a mobile app with few steps using only HTML, CSS and Java Script. I developed this App using  Jquery, AngularJS and Bootstrap, but you can use other Frameworks for web development.</P>
 <table>
 <tr>
 <td>
@@ -10,6 +9,8 @@
 </td>
 </tr>
 </table>
+
+<p align="justify"> <a href="http://cordova.apache.org/">Apache Cordova</a> is a mobile application development framework that allows you create a mobile app with few steps using only HTML, CSS and Java Script. I developed this App using  Jquery, AngularJS and Bootstrap, but you can use other Frameworks for web development.</P>
 <p align="justify">Address Book App consumes a REST Web Api to create a new Contact, edit a Contact, delete a Contact and list all Contacts. This REST Web Api actually doesn't create, update or delete a record, but it returns a valid http status to simulate these operations. For data manipulation and presentation it uses Angular.js with bootstrap. It allow contains referente to Sweet Alert (customized popups).<br>
 <i>Reference:</i><br>
 Sweet alert: http://t4t5.github.io/sweetalert/<br>
