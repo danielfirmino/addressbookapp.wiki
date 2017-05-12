@@ -1,4 +1,4 @@
- # Address Book App: A Mobile App sample developed with Apache Cordova
+ # <img src="http://firmino.somee.com/static/img/printAndroidAddressApp.png" with="30" height="55"> Address Book App: A Mobile App sample developed with Apache Cordova
 <table>
 <tr>
 <td>
